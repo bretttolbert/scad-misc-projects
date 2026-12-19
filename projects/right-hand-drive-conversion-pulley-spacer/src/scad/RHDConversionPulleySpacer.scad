@@ -20,6 +20,7 @@ bolt_radius = get(PARAMS, "bolt_radius");
 num_holes   = get(PARAMS, "num_holes");
 hole_dia    = get(PARAMS, "hole_dia");
 
+SHOW_2D_PROJECTION = false;
 
 module mounting_ring() {
     difference() {
@@ -42,9 +43,10 @@ module mounting_ring() {
 
 
 
-//mounting_ring();
-
-projection(cut = false) {
-    mounting_ring(); 
+if (SHOW_2D_PROJECTION) {
+    projection(cut = false)
+        mounting_ring();
+} else {
+    mounting_ring();
 }
 
