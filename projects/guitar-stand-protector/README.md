@@ -1,6 +1,6 @@
 # Guitar Stand Protector
 
-OpenSCAD protector for a guitar stand.
+Replacement protective cover for a guitar stand. Print with TPU filament.
 
 ## Screenshots
 
