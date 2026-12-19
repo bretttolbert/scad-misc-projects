@@ -6,6 +6,12 @@ This repository contains miscellaneous OpenSCAD projects of mine that do not hav
 
 - [12V Ceiling Fan Blade](projects/12V-ceiling-fan-blade/)  
   ![12V ceiling fan blade](projects/12V-ceiling-fan-blade/screenshots/12V-ceiling_fan_blade-v0.5.png)
+- [Bolt Handle](projects/bolt-handle/)
+
+  ![Bolt handle example](projects/bolt-handle/screenshots/BoltHandleExample.png)
+- [Bolt Handle Dexterity Trainer](projects/bolt-handle-dexterity-trainer/)
+
+  ![Bolt handle dexterity trainer](projects/bolt-handle-dexterity-trainer/screenshots/BoltHandleDexterityTrainer.png)
 - [Folding Knife Frame Lock](projects/folding-knife-frame-lock/)  
   ![Folding knife frame lock](projects/folding-knife-frame-lock/screenshots/k_blade_mod_v1.1.png)
 - [Glencairn Whisky Glass Cover](projects/glencairn-whisky-glass-cover/whisky-glass-cover/)  

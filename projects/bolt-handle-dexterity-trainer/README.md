@@ -1,0 +1,11 @@
+# Bolt Handle Dexterity Trainer
+
+Parametric OpenSCAD set of bolt-handle nuts for practicing fine-motor control. The layout includes nine combinations of handle length and width, with each part labeled by its dimensions.
+
+Open `BoltHandleDexterityTrainer.scad` to adjust the trainer sizes, spacing, bolt dimensions, and view. The model reuses the bolt-handle geometry from the neighboring project.
+
+A compression spring may be added to increase resistance. As a starting-point suggestion, use a spring with 2.0 mm wire diameter, 18 mm outer diameter, and 100 mm free length; check that it fits your assembly and desired resistance.
+
+## Screenshot
+
+![Bolt handle dexterity trainer layout](screenshots/BoltHandleDexterityTrainer.png)
