@@ -1,16 +1,17 @@
-include <box_common_1.4.scad>
+include <box_common.scad>
+
+// banana_pi_zero_mount_top v0.5
 
 //basic parameters
 wall_thickness = 1;
 board_dim = [32.5+wall_thickness*2, 67+wall_thickness*2];
 
 //studs parameters (studs for the pi)
-stud_height = 40;
+stud_height = 32.85;
 stud_outer_diam = 6;
 stud_inner_diam = 2;
 stud_hole_spacing = [25, 57];
 stud_y_shift = 0;
-
 
 height=6;
 
@@ -22,7 +23,7 @@ sevenseg_display_height = 14;
 
 //studs paremters (7-segment studs)
 sevenseg_stud_height = 6.8;
-sevenseg_stud_hole_spacing = [21, 31];
+sevenseg_stud_hole_spacing = [19.5, 31];
 sevenseg_stud_y_shift = 0;
 
 

@@ -1,3 +1,4 @@
+// 12V-ceiling_fan_blade v0.5
 bracket_width = 20.75;
 blade_mount_coupler_height = 12.3;
 blade_mount_coupler_offset = 6;
@@ -9,7 +10,7 @@ blade_width = 54;
 blade_length = 156;
 blade_thickness = 2;
 bracketmount_zheight = blade_thickness*3;
-bracketmount_zoffset = 2;
+bracket_mount_zoffset = 2;
 angle = 10;
 blade_start = blade_length/2;
 curve = 3;
@@ -59,6 +60,6 @@ union() {
     BladeMountCoupler(blade_mount_coupler_height, bracket_width, bracketmount_zheight);
     
     rotate([-angle,0,0])
-    translate([-bracket_offset, 0, bracketmount_zoffset])
+    translate([-bracket_offset, 0, bracket_mount_zoffset])
     BladeMount(bracket_height, bracket_width, bracket_zheight, hole_diam);
 }

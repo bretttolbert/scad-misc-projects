@@ -4,4 +4,4 @@ OpenSCAD protector for a guitar stand.
 
 ## Screenshots
 
-![Guitar stand protector](screenshots/guitar_stand_protector_1.0.png)
+![Guitar stand protector](screenshots/guitar_stand_protector.png)

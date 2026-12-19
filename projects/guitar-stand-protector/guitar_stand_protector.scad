@@ -1,3 +1,5 @@
+// guitar_stand_protector v1.0
+
 inner_width = 71.50;
 inner_height = 12.11;
 inner_thickness = 3.26;

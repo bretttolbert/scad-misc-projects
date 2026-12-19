@@ -27,5 +27,5 @@ difference() {
     color("green")
     linear_extrude(svg_height)
     scale(0.04)
-    offset(0.01) import("maker-s-mark-without-trademark.svg", center=true);
+    offset(0.01) import("resources/maker-s-mark-without-trademark.svg", center=true);
 }

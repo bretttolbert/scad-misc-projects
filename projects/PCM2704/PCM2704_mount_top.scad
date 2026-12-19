@@ -1,4 +1,6 @@
-include <PCM2704_common_1.3.scad>
+include <PCM2704_common.scad>
+
+// PCM2704_mount_top v1.4
 
 wall_thickness = 1;
 board_dim = [52+wall_thickness*2, 58.5+wall_thickness*2];

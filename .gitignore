@@ -222,7 +222,5 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# stl files
-*.stl
-*.3mf
-*.gcode
+# Generated OpenSCAD output
+out/

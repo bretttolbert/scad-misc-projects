@@ -1,7 +1,7 @@
 # Glencairn Whisky Glass Cover (Millimeters)
 
-Millimeter-based OpenSCAD cover for a Glencairn whisky glass.
+OpenSCAD cover for a Glencairn whisky glass with Maker's Mark logo (projected from SVG file)
 
 ## Screenshots
 
-![Glencairn whisky glass cover in millimeters](screenshots/whisky-glass-cover-mm-1.1.png)
+![Glencairn whisky glass cover with Maker's Mark logo](screenshots/whisky-glass-cover-mm.png)

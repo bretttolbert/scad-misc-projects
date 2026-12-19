@@ -18,4 +18,4 @@
 I've successfully printed v1.4 in both TPU and PLA. Both prints turned out pretty well but I think I prefer the PLA one. It seems more secure whereas the TPU one is a bit looser and allows some movement. The advantage of the TPU one, on the other hand, is that it could flex to accommodate a bigger flashlight. I printed both at 15% infill.
 ## Screenshots
 
-![Tippmann A5 flashlight barrel mount](screenshots/tippmann_a5_flashlight_barrel_mount_v1.4.png)
+![Tippmann A5 flashlight barrel mount](screenshots/tippmann_a5_flashlight_barrel_mount.png)

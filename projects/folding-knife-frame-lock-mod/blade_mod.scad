@@ -1,4 +1,6 @@
-
+// Original model: Folding Knife Frame Lock Kizer Begleiter by fumbucker
+// https://www.thingiverse.com/thing:2590320/files
+// Modified to adjust hole position and size
 HOLE_R = 3;
 NEW_HOLE_R = 2.43;
 HOLE_OFFSET_X = 14;
@@ -11,7 +13,7 @@ BLADE_THICKNESS = 1.6;
 
 difference() {
 union() {
-    import("k_blade.stl");
+    import("resources/blade.stl");
     //fill the hole
     translate([HOLE_OFFSET_X,HOLE_OFFSET_Y,HOLE_OFFSET_Z])
     cylinder(h=BLADE_THICKNESS, r=HOLE_R, $fn=100);

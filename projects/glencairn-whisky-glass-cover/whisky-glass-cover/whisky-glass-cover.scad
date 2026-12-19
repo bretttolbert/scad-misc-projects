@@ -1,3 +1,4 @@
+// whisky-glass-cover v1.1
 cover_outer_diam = 50;
 glass_outer_diam = 46.25; //1.0 = 46.5
 glass_inner_diam = 43.25; //1.0 = 43.0

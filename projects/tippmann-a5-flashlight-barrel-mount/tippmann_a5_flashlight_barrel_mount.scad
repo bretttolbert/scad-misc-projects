@@ -1,5 +1,6 @@
-//Designed for Tippmann A5 standard barrel and S&W M&P 12 flashlight
-//Derived from "Double pipe clamp for 12mm" by clem38 https://www.thingiverse.com/thing:2752933
+// tippmann_a5_flashlight_barrel_mount v1.4
+// Designed for Tippmann A5 standard barrel and S&W M&P 12 flashlight
+// Derived from "Double pipe clamp for 12mm" by clem38 https://www.thingiverse.com/thing:2752933
 
 // Tolerancy for tube Holes
 TOLERANCY = 0.4; // [0:2]
