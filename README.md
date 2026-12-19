@@ -21,18 +21,13 @@ This repository contains miscellaneous OpenSCAD projects of mine that do not hav
 - [Folding Knife Frame Lock (Modified)](projects/folding-knife-frame-lock-mod/)
 
   ![Modified folding knife blade](projects/folding-knife-frame-lock-mod/screenshots/blade_mod.png)
-- [Glencairn Whisky Glass Cover](projects/glencairn-whisky-glass-cover/whisky-glass-cover/)  
-  ![Glencairn whisky glass cover](projects/glencairn-whisky-glass-cover/whisky-glass-cover/screenshots/whisky-glass-cover.png)
-- [Glencairn Whisky Glass Cover (Maker's Mark logo)](projects/glencairn-whisky-glass-cover/whisky-glass-cover-mm/)
-
-  ![Glencairn whisky glass cover in millimeters](projects/glencairn-whisky-glass-cover/whisky-glass-cover-mm/screenshots/whisky-glass-cover-mm.png)
+- [Glencairn Whisky Glass Covers](projects/glencairn-whisky-glass-cover/)
+  [![Glencairn whisky glass cover](projects/glencairn-whisky-glass-cover/whisky-glass-cover/screenshots/whisky-glass-cover.png)](projects/glencairn-whisky-glass-cover/)
 - [Guitar Stand Protective Cover](projects/guitar-stand-protective-cover/)
 
   ![Guitar stand protective cover](projects/guitar-stand-protective-cover/screenshots/guitar_stand_protective_cover.png)
-- [Starbucks Workers United Siren Magnet](projects/svg-magnets/starbucks/starbucks-workers-united-siren/)
-  ![Starbucks Workers United siren magnet](projects/svg-magnets/starbucks/starbucks-workers-united-siren/screenshots/Starbucks_button_siren.png)
-- [Starbucks Workers United Skeleton Magnet](projects/svg-magnets/starbucks/starbucks-workers-united-skeleton/)
-  ![Starbucks Workers United skeleton magnet](projects/svg-magnets/starbucks/starbucks-workers-united-skeleton/screenshots/Starbucks_button.png)
+- [SVG Magnets](projects/svg-magnets/)
+  [![Starbucks Workers United siren magnet](projects/svg-magnets/starbucks/starbucks-workers-united-siren/screenshots/Starbucks_button_siren.png)](projects/svg-magnets/)
 - [PCM2704 Mounts](projects/PCM2704/)  
   ![PCM2704 mount](projects/PCM2704/screenshots/PCM2704_mount_bottom.png)
 - [Phono Preamp Holder](projects/phono-preamp-holder/)
