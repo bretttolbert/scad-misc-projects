@@ -1,6 +1,7 @@
 # Bolt Handle Dexterity Trainer
 
-Parametric OpenSCAD set of bolt-handle nuts for practicing fine-motor control. The layout includes nine combinations of handle length and width, with each part labeled by its dimensions.
+Parametric OpenSCAD set of bolt-handle nuts for practicing fine-motor control.
+The layout contains nine combinations of handle length and width. Each piece is labeled with its calculated length and width, making it possible to progress through progressively more difficult grips. Longer handles increase resistance from thread friction, while narrower widths reduce leverage and make turning more difficult.
 
 ## Possible Applications
 
