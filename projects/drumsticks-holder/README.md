@@ -13,3 +13,7 @@ The model source is [`src/scad/drumsticks_holder_bottom.scad`](src/scad/drumstic
 ![Drumsticks stored in the holder](img/PXL_20260730_113656491.jpg)
 
 ![Bottom of the holder](img/PXL_20260730_113704530.jpg)
+
+## Links
+
+- https://www.printables.com/model/1795244-3d-printed-plug-for-drumsticks-holder-made-from-3

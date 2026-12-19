@@ -15,3 +15,7 @@ The model is [`src/scad/phono-preamp-holder.scad`](src/scad/phono-preamp-holder.
 ## Installed
 
 ![Phono preamp and switch installed in the holder](img/PXL_20260730_104809981.jpg)
+
+## Links
+
+- https://www.printables.com/model/1795238-preamp-and-input-switch-holder

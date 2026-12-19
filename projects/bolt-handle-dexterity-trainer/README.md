@@ -14,7 +14,8 @@ This is a practice aid, not a medical device or a substitute for professional th
 
 Open `src/scad/BoltHandleDexterityTrainer.scad` to adjust the trainer sizes, spacing, bolt dimensions, and view. The model reuses the bolt-handle geometry from the neighboring project.
 
-A compression spring may be added to increase resistance. As a starting-point suggestion, use a spring with 2.0 mm wire diameter, 18 mm outer diameter, and 100 mm free length; check that it fits your assembly and desired resistance.
+- A compression spring may be added to increase resistance. As a starting-point suggestion, use a spring with 2.0 mm wire diameter, 18 mm outer diameter, and 100 mm free length; check that it fits your assembly and desired resistance.
+- Alternatively beeswax or rosin may be used to increase resistance.
 
 ## Screenshot
 

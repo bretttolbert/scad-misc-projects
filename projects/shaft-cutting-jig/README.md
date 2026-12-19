@@ -7,3 +7,7 @@ The model source is [`shaft_cutting_jig.scad`](shaft_cutting_jig.scad). Adjust t
 ## Screenshot
 
 ![Shaft cutting jig](screenshots/shaft_cutting_jig.png)
+
+## Links
+
+- https://www.printables.com/model/1757252-jig-for-cutting-8mm-shafts

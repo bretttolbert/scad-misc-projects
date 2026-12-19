@@ -15,9 +15,9 @@ This repository contains miscellaneous OpenSCAD projects of mine that do not hav
 - [Drumsticks Holder](projects/drumsticks-holder/)
 
   ![Drumsticks holder bottom insert](projects/drumsticks-holder/screenshots/drumsticks_holder_bottom.png)
-- [Fan Holder](projects/fan-holder/)
+- [Fan Can Holder](projects/fan-can-holder/)
 
-  ![Fan holder sleeve and screw-on coupler](projects/fan-holder/screenshots/fan_holder.png)
+  ![Fan can holder sleeve and screw-on coupler](projects/fan-can-holder/screenshots/fan_holder.png)
 - [Folding Knife Frame Lock (Modified)](projects/folding-knife-frame-lock-mod/)
 
   ![Modified folding knife blade](projects/folding-knife-frame-lock-mod/screenshots/blade_mod.png)
