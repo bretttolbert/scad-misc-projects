@@ -1,17 +1,17 @@
-// Starbucks_button v1.0.3
+// Starbucks_button_siren v1.0.3
 disc_height = 3;
 magnet_height = 3.75;
-outer_diam = 40;
+outer_diam = 60;
 magnet_diam = 31;
-inner_diam = outer_diam * 0.92;
-text_radius = outer_diam * 0.36;
+inner_diam = outer_diam * 0.94;
+text_radius = outer_diam * 0.376;
 font = "Liberation Sans:style=Bold";
-font_size = 3.2;
-text_height = 1;
-svg_height = 9.5;
-star_diam_outer = 2;
-star_diam_inner = star_diam_outer/2;
-star_ring_radius = (outer_diam/2) * 0.80;
+font_size = 4.35;
+text_height = 1.25;
+svg_height = text_height;
+star_diam_outer = 2.5;
+star_diam_inner = star_diam_outer*0.45;
+star_ring_radius = outer_diam * 0.41;
 top_2_stars_angle = 24;
 
 // points = number of points (minimum 3)
@@ -100,23 +100,44 @@ module StarbucksButtonBase() {
     }
 
     module disc(outer_diam, inner_diam) {
+        //top
         color("white")
         translate([0,0,disc_height + text_height/2])
         difference() {
             cylinder(h=text_height, d=outer_diam, center=true, $fn=100);
+            translate([0,0,0.1])
             cylinder(h=text_height, d=inner_diam, center=true, $fn=100);
         };
+        
+        //center
+        translate([0,0,disc_height + text_height/2])
+        cylinder(h=text_height, d=outer_diam*0.72, center=true, $fn=100);
 
+        //bottom
         color("black")
         translate([0,0,disc_height/2])
         cylinder(h=disc_height, d=outer_diam, center=true, $fn=100);    
     }
+
+    difference() {
 
     //subtract hole for magnet
     difference() {
         disc(outer_diam, inner_diam);
         cylinder(h=magnet_height, d=magnet_diam, center=true, $fn=100);
     };
+  
+    //subtract SVG
+    //svg_offset_y = disc_height*3 + (text_height*8) + svg_height;
+    //svg_offset_y = disc_height/2 + disc_height + (text_height*4) + svg_height;
+    svg_offset_y = disc_height;
+    color("white")
+    translate([0, 0, svg_offset_y+0.1])
+    linear_extrude(svg_height)
+    scale(0.163)
+    offset(0.01) import("../resources/Starbucks.svg", center=true);
+    };
+        
 
     text_offset_y = disc_height + text_height/2;
 
@@ -133,14 +154,6 @@ module StarbucksButtonBase() {
     linear_extrude(text_height, center=true)
     revolve_text_bottom(text_radius, "UNITED", 13.5, font, font_size, 41.8);
 
-
-    svg_offset_y = disc_height/2 + disc_height + (text_height*4) + svg_height;
-
-    color("white")
-    scale(0.1455)
-    translate([0, 0, svg_offset_y])
-    linear_extrude(svg_height)
-    offset(0.01) import("resources/StarBucks_White.svg", center=true);
 
 }
 

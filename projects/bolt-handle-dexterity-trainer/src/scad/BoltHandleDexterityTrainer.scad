@@ -1,4 +1,4 @@
-use <../bolt-handle/BoltHandle.scad>
+use <../../../bolt-handle/src/scad/BoltHandle.scad>
 
 /* [Bolt] */
 bolt_diameter = 12;

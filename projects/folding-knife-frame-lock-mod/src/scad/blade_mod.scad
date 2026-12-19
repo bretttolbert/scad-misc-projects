@@ -13,7 +13,7 @@ BLADE_THICKNESS = 1.6;
 
 difference() {
 union() {
-    import("resources/blade.stl");
+    import("../resources/blade.stl");
     //fill the hole
     translate([HOLE_OFFSET_X,HOLE_OFFSET_Y,HOLE_OFFSET_Z])
     cylinder(h=BLADE_THICKNESS, r=HOLE_R, $fn=100);

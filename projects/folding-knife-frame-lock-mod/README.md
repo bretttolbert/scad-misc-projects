@@ -4,13 +4,13 @@ Derived from [Folding Knife Frame Lock Kizer Begleiter by fumbucker](https://www
 
 ## Original files (resources; only blade is modified)
 
-- [blade.stl](./resources/blade.stl)
-- [handle.stl](./resources/handle.stl)
-- [pin.stl](./resources/pin.stl)
+- [blade.stl](./src/resources/blade.stl)
+- [handle.stl](./src/resources/handle.stl)
+- [pin.stl](./src/resources/pin.stl)
 
 ## Modifications (output)
 
-- `blade_mod.scad` - Moves the hole 1 mm forward on the Y axis to get a tighter lock and eliminate blade wiggle. The rendered model is in `out/blade_mod.stl`.
+- `src/scad/blade_mod.scad` - Moves the hole 1 mm forward on the Y axis to get a tighter lock and eliminate blade wiggle. The rendered model is in `out/blade_mod.stl`.
 
 I used an M5x16mm bolt & nut instead of the printed pin. I also glued washers on either side of the blade.
 
