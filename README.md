@@ -12,6 +12,12 @@ This repository contains miscellaneous OpenSCAD projects of mine that do not hav
 - [Bolt Handle Dexterity Trainer](projects/bolt-handle-dexterity-trainer/)
 
   ![Bolt handle dexterity trainer](projects/bolt-handle-dexterity-trainer/screenshots/BoltHandleDexterityTrainer.png)
+- [Drumsticks Holder](projects/drumsticks-holder/)
+
+  ![Drumsticks holder bottom insert](projects/drumsticks-holder/screenshots/drumsticks_holder_bottom.png)
+- [Fan Holder](projects/fan-holder/)
+
+  ![Fan holder sleeve and screw-on coupler](projects/fan-holder/screenshots/fan_holder.png)
 - [Folding Knife Frame Lock (Modified)](projects/folding-knife-frame-lock-mod/)
 
   ![Modified folding knife blade](projects/folding-knife-frame-lock-mod/screenshots/blade_mod.png)
@@ -29,6 +35,15 @@ This repository contains miscellaneous OpenSCAD projects of mine that do not hav
   ![Starbucks Workers United skeleton magnet](projects/magnets/starbucks/starbucks-workers-united-skeleton/screenshots/Starbucks_button.png)
 - [PCM2704 Mounts](projects/PCM2704/)  
   ![PCM2704 mount](projects/PCM2704/screenshots/PCM2704_mount_bottom.png)
+- [Phono Preamp Holder](projects/phono-preamp-holder/)
+
+  ![Phono preamp and switch holder](projects/phono-preamp-holder/screenshots/phono-preamp-holder.png)
+- [Right-Hand-Drive Conversion Pulley Spacer](projects/right-hand-drive-conversion-pulley-spacer/)
+
+  ![Right-hand-drive conversion pulley spacer projection](projects/right-hand-drive-conversion-pulley-spacer/screenshots/RHDConversionPulleySpacer.png)
+- [Shaft Cutting Jig](projects/shaft-cutting-jig/)
+
+  ![Shaft cutting jig](projects/shaft-cutting-jig/screenshots/shaft_cutting_jig.png)
 - [Tippmann A5 Flashlight Barrel Mount](projects/tippmann-a5-flashlight-barrel-mount/)  
   ![Tippmann A5 flashlight barrel mount](projects/tippmann-a5-flashlight-barrel-mount/screenshots/tippmann_a5_flashlight_barrel_mount.png)
 
