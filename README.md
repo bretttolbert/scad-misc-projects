@@ -20,8 +20,9 @@ This repository contains miscellaneous OpenSCAD projects of mine that do not hav
 - [Glencairn Whisky Glass Cover (Maker's Mark logo)](projects/glencairn-whisky-glass-cover/whisky-glass-cover-mm/)
 
   ![Glencairn whisky glass cover in millimeters](projects/glencairn-whisky-glass-cover/whisky-glass-cover-mm/screenshots/whisky-glass-cover-mm.png)
-- [Guitar Stand Protector](projects/guitar-stand-protector/)  
-  ![Guitar stand protector](projects/guitar-stand-protector/screenshots/guitar_stand_protector.png)
+- [Guitar Stand Protective Cover](projects/guitar-stand-protective-cover/)
+
+  ![Guitar stand protective cover](projects/guitar-stand-protective-cover/screenshots/guitar_stand_protective_cover.png)
 - [Starbucks Workers United Siren Magnet](projects/magnets/starbucks/starbucks-workers-united-siren/)  
   ![Starbucks Workers United siren magnet](projects/magnets/starbucks/starbucks-workers-united-siren/screenshots/Starbucks_button_siren.png)
 - [Starbucks Workers United Skeleton Magnet](projects/magnets/starbucks/starbucks-workers-united-skeleton/)  
