@@ -5,44 +5,116 @@ This repository contains miscellaneous OpenSCAD projects of mine that do not hav
 ## Projects
 
 - [12V Ceiling Fan Blade](projects/12V-ceiling-fan-blade/)  
-  ![12V ceiling fan blade](projects/12V-ceiling-fan-blade/screenshots/12V-ceiling_fan_blade.png)
+<!-- screenshots:start projects/12V-ceiling-fan-blade -->
+![All parts](projects/12V-ceiling-fan-blade/screenshots/layout.png)
+<!-- screenshots:end projects/12V-ceiling-fan-blade -->
 - [Bolt Handle](projects/bolt-handle/)
 
-  ![Bolt handle example](projects/bolt-handle/screenshots/BoltHandleExample.png)
+<!-- screenshots:start projects/bolt-handle -->
+![All parts](projects/bolt-handle/screenshots/layout.png)
+<!-- screenshots:end projects/bolt-handle -->
 - [Bolt Handle Dexterity Trainer](projects/bolt-handle-dexterity-trainer/)
 
-  ![Bolt handle dexterity trainer](projects/bolt-handle-dexterity-trainer/screenshots/BoltHandleDexterityTrainer.png)
+<!-- screenshots:start projects/bolt-handle-dexterity-trainer -->
+![All parts](projects/bolt-handle-dexterity-trainer/screenshots/layout.png)
+<!-- screenshots:end projects/bolt-handle-dexterity-trainer -->
 - [Drumsticks Holder](projects/drumsticks-holder/)
 
-  ![Drumsticks holder bottom insert](projects/drumsticks-holder/screenshots/drumsticks_holder_bottom.png)
+<!-- screenshots:start projects/drumsticks-holder -->
+![All parts](projects/drumsticks-holder/screenshots/layout.png)
+<!-- screenshots:end projects/drumsticks-holder -->
 - [Fan Can Holder](projects/fan-can-holder/)
 
-  ![Fan can holder sleeve and screw-on coupler](projects/fan-can-holder/screenshots/fan_holder.png)
+<!-- screenshots:start projects/fan-can-holder -->
+![All parts](projects/fan-can-holder/screenshots/layout.png)
+<!-- screenshots:end projects/fan-can-holder -->
 - [Folding Knife Frame Lock (Modified)](projects/folding-knife-frame-lock-mod/)
 
-  ![Modified folding knife blade](projects/folding-knife-frame-lock-mod/screenshots/blade_mod.png)
+<!-- screenshots:start projects/folding-knife-frame-lock-mod -->
+![All parts](projects/folding-knife-frame-lock-mod/screenshots/layout.png)
+<!-- screenshots:end projects/folding-knife-frame-lock-mod -->
 - [Glencairn Whisky Glass Covers](projects/glencairn-whisky-glass-cover/)
-  [![Glencairn whisky glass cover](projects/glencairn-whisky-glass-cover/whisky-glass-cover/screenshots/whisky-glass-cover.png)](projects/glencairn-whisky-glass-cover/)
+<!-- screenshots:start projects/glencairn-whisky-glass-cover/whisky-glass-cover -->
+![All parts](projects/glencairn-whisky-glass-cover/whisky-glass-cover/screenshots/layout.png)
+<!-- screenshots:end projects/glencairn-whisky-glass-cover/whisky-glass-cover -->
+<!-- screenshots:start projects/glencairn-whisky-glass-cover/whisky-glass-cover-mm -->
+![All parts](projects/glencairn-whisky-glass-cover/whisky-glass-cover-mm/screenshots/layout.png)
+<!-- screenshots:end projects/glencairn-whisky-glass-cover/whisky-glass-cover-mm -->
 - [Guitar Stand Protective Cover](projects/guitar-stand-protective-cover/)
 
-  ![Guitar stand protective cover](projects/guitar-stand-protective-cover/screenshots/guitar_stand_protective_cover.png)
+<!-- screenshots:start projects/guitar-stand-protective-cover -->
+![All parts](projects/guitar-stand-protective-cover/screenshots/layout.png)
+<!-- screenshots:end projects/guitar-stand-protective-cover -->
 - [SVG Magnets](projects/svg-magnets/)
-  [![Starbucks Workers United siren magnet](projects/svg-magnets/starbucks/starbucks-workers-united-siren/screenshots/Starbucks_button_siren.png)](projects/svg-magnets/)
+<!-- screenshots:start projects/svg-magnets/starbucks/starbucks-workers-united-siren -->
+![All parts](projects/svg-magnets/starbucks/starbucks-workers-united-siren/screenshots/layout.png)
+<!-- screenshots:end projects/svg-magnets/starbucks/starbucks-workers-united-siren -->
+<!-- screenshots:start projects/svg-magnets/starbucks/starbucks-workers-united-skeleton -->
+![All parts](projects/svg-magnets/starbucks/starbucks-workers-united-skeleton/screenshots/layout.png)
+<!-- screenshots:end projects/svg-magnets/starbucks/starbucks-workers-united-skeleton -->
 - [PCM2704 Mounts](projects/PCM2704/)  
-  ![PCM2704 mount](projects/PCM2704/screenshots/PCM2704_mount_bottom.png)
+<!-- screenshots:start projects/PCM2704 -->
+![All parts](projects/PCM2704/screenshots/layout.png)
+<!-- screenshots:end projects/PCM2704 -->
 - [Phono Preamp Holder](projects/phono-preamp-holder/)
 
-  ![Phono preamp and switch holder](projects/phono-preamp-holder/screenshots/phono-preamp-holder.png)
+<!-- screenshots:start projects/phono-preamp-holder -->
+![All parts](projects/phono-preamp-holder/screenshots/layout.png)
+<!-- screenshots:end projects/phono-preamp-holder -->
 - [Right-Hand-Drive Conversion Pulley Spacer](projects/right-hand-drive-conversion-pulley-spacer/)
 
-  ![Right-hand-drive conversion pulley spacer projection](projects/right-hand-drive-conversion-pulley-spacer/screenshots/RHDConversionPulleySpacer.png)
+<!-- screenshots:start projects/right-hand-drive-conversion-pulley-spacer -->
+![All parts](projects/right-hand-drive-conversion-pulley-spacer/screenshots/layout.png)
+<!-- screenshots:end projects/right-hand-drive-conversion-pulley-spacer -->
 - [Shaft Cutting Jig](projects/shaft-cutting-jig/)
 
-  ![Shaft cutting jig](projects/shaft-cutting-jig/screenshots/shaft_cutting_jig.png)
+<!-- screenshots:start projects/shaft-cutting-jig -->
+![All parts](projects/shaft-cutting-jig/screenshots/layout.png)
+<!-- screenshots:end projects/shaft-cutting-jig -->
 - [Tippmann A5 Flashlight Barrel Mount](projects/tippmann-a5-flashlight-barrel-mount/)  
-  ![Tippmann A5 flashlight barrel mount](projects/tippmann-a5-flashlight-barrel-mount/screenshots/tippmann_a5_flashlight_barrel_mount.png)
+<!-- screenshots:start projects/tippmann-a5-flashlight-barrel-mount -->
+![All parts](projects/tippmann-a5-flashlight-barrel-mount/screenshots/layout.png)
+<!-- screenshots:end projects/tippmann-a5-flashlight-barrel-mount -->
 
 ## Projects with their own repositories
 
 - [scad-phone-holder-magnet](https://github.com/bretttolbert/scad-phone-holder-magnet)  
   ![Phone holder magnet](screenshots/scad-phone-holder-magnet.png)
+
+## Development
+
+OpenSCAD is required; the fan/can holder also requires [BOSL2](https://github.com/BelfrySCAD/BOSL2) in the OpenSCAD library path.
+
+Run `make` (or `make -j4`) at the repository root to export every part of every leaf project to that project's `out/` directory. Nested cover and SVG-magnet projects are discovered recursively. Run `make projects/bolt-handle` to build one project, or `make -C projects/bolt-handle out/handle_inner.stl` to build one part. `make clean` removes generated `out/` directories.
+
+Each leaf project has a [main.scad entrypoint](projects/bolt-handle/src/scad/main.scad) defining `PARTS`, `LAYOUTS`, and `ACTIONS`. `parts` defaults to all parts; `layout` defaults to `"default"` (also selected by `""`). A single part ignores `layout`. `action` defaults to `"render"`.
+
+Query metadata with:
+
+```sh
+openscad --export-format=echo -o - \
+  -D 'action="echovars"' -D 'echovars=["ACTIONS","LAYOUTS","PARTS"]' \
+  projects/bolt-handle/src/scad/main.scad
+```
+
+The `echovars` action also accepts `action`, `layout`, `parts`, and `echovars`.
+
+### Screenshots
+
+Run `make screenshots` to update all projects, or `make -C projects/bolt-handle screenshots` for one. A full run renders all defined parts in the default layout to `screenshots/layout.png`, then each part to `screenshots/<part>.png`. Leaf READMEs show the layout and every part; ancestor READMEs show only each project's layout.
+
+The [screenshot script](dev/scripts/update_screenshots.sh) accepts `-p DIR` to select a leaf project, `-w NUM` and `-H NUM` for image dimensions, and `-c FILE` or `-o DIR` overrides when `-p` is provided. Pass part names to update only matching previews without changing README galleries:
+
+```sh
+./dev/scripts/update_screenshots.sh -p projects/bolt-handle handle_inner
+```
+
+Camera settings live in each project's `screenshots.conf`, using `part_<part>` and optional `part_layout` variables. Unconfigured cameras fit and center the model automatically. The script discovers parts from OpenSCAD, not from the camera config. `OPENSCAD` can override the executable for both make and the script.
+
+Multi-part layout images use OpenCSG preview so separate printable pieces do not require an expensive combined CGAL union. Set `layout_render=true` in a project's camera config to fully render its layout when preview surfaces have artifacts (as for the fan/can holder). Individual part images and STL exports use full geometry rendering.
+
+PNG rendering needs a graphical display. On headless Linux, run `xvfb-run -a make screenshots`. Full runs maintain `screenshots:start` / `screenshots:end` gallery markers and `screenshot:<part>` image markers while preserving surrounding README text.
+
+## License
+
+See [LICENSE](LICENSE) for the GNU General Public License v3.0 terms.

@@ -1,4 +1,4 @@
-use <BoltHandle.scad>
+include <BoltHandle.scad>
 
 /* [Bolt] */
 bolt_diameter = 12;
@@ -13,7 +13,7 @@ inner_width = 22;
 
 /* [Handle] */
 // Print the two parts separately, or inspect them together.
-view = "print"; // [print, assembled, section, bottom, top, inner, bolt]
+view = is_undef($part) ? "print" : $part == "handle_inner" ? "bottom" : "top"; // [print, assembled, section, bottom, top, inner, bolt]
 screw_count = 2; // [2:1:4]
 sliding_clearance = 0.3;
 include_screw_holes = true;

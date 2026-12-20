@@ -1,6 +1,7 @@
 include <BOSL2/std.scad>
 include <BOSL2/screws.scad>
 
+module fan_holder_model() {
 sleeve_tot_h = 62;
 sleeve_tot_h_test = 10;
 sleeve_outer_r = 33; //same as beer can
@@ -175,7 +176,20 @@ base_l = sleeve_holder_base_l;
 base_h = sleeve_holder_base_h;
 
 
-difference() {
+if (!is_undef($part)) {
+    if ($part == "sleeve")
+        Sleeve(sleeve_outer_r, sleeve_tot_h, sleeve_inner_w, sleeve_inner_d, sleeve_inner_h, sleeve_bottom_h);
+    else if ($part == "coupler")
+        translate([0, 0, sleeve_holder_screw_h])
+            SleeveHolderCoupler(sleeve_tot_h - global_render_margin, sleeve_holder_outer_r, sleeve_outer_r + sleeve_holder_spacing);
+    else if ($part == "base")
+        difference() {
+            SleeveHolderBase(base_w, base_l, base_h);
+            SleeveHolderBaseScrewHoles(base_w, base_l, base_h);
+        }
+    else if ($part == "corner_clip")
+        translate([0, 0, sleeve_holder_corner_clip_h]) SleeveHolderCornerClip();
+} else difference() {
     
 
     union() {
@@ -197,3 +211,6 @@ difference() {
     //translate([0,0,global_render_margin])
     SleeveHolderBaseScrewHoles(base_w, base_l, base_h);
 }
+}
+
+fan_holder_model();

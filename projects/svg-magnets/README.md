@@ -6,8 +6,12 @@ Small magnets in a challenge-coin-like form factor, with designs engraved by pro
 
 - [Starbucks Workers United Siren Magnet](starbucks/starbucks-workers-united-siren/)
 
-	![Starbucks Workers United siren magnet](starbucks/starbucks-workers-united-siren/screenshots/Starbucks_button_siren.png)
+<!-- screenshots:start starbucks/starbucks-workers-united-siren -->
+![All parts](starbucks/starbucks-workers-united-siren/screenshots/layout.png)
+<!-- screenshots:end starbucks/starbucks-workers-united-siren -->
 - [Starbucks Workers United Skeleton Magnet](starbucks/starbucks-workers-united-skeleton/)
 
-	![Starbucks Workers United skeleton magnet](starbucks/starbucks-workers-united-skeleton/screenshots/Starbucks_button.png)
+<!-- screenshots:start starbucks/starbucks-workers-united-skeleton -->
+![All parts](starbucks/starbucks-workers-united-skeleton/screenshots/layout.png)
+<!-- screenshots:end starbucks/starbucks-workers-united-skeleton -->
 

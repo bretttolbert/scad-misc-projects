@@ -1,4 +1,4 @@
-use <../../../bolt-handle/src/scad/BoltHandle.scad>
+include <../../../bolt-handle/src/scad/BoltHandle.scad>
 
 /* [Bolt] */
 bolt_diameter = 12;
@@ -12,7 +12,7 @@ bolt_head_clearance = 0.4;
 inner_width = 22;
 
 /* [Handle] */
-view = "layout"; // [layout, handle_inner, handle_outer, nut, assembled, section, bolt_reference]
+view = is_undef($part) ? "layout" : $part == "handle_inner" || $part == "handle_outer" ? $part : "nut"; // [layout, handle_inner, handle_outer, nut, assembled, section, bolt_reference]
 screw_count = 2; // [2:1:4]
 sliding_clearance = 0.3;
 
@@ -20,8 +20,8 @@ sliding_clearance = 0.3;
 length_increase_percent = 52;
 width_increase_percent = 20;
 trainer_spacing = 10;
-nut_length_size = 1; // [1:1:3]
-nut_width_size = 1; // [1:1:3]
+nut_length_size = is_undef($nut_length_size) ? 1 : $nut_length_size; // [1:1:3]
+nut_width_size = is_undef($nut_width_size) ? 1 : $nut_width_size; // [1:1:3]
 
 /* [Text] */
 bolt_mark_text = str("M", bolt_diameter);

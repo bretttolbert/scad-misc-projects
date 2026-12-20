@@ -97,4 +97,11 @@ module split_tube_holder_block() {
     }
 }
 
-split_tube_holder_block() ;
+if (is_undef($part))
+    split_tube_holder_block();
+else
+    intersection() {
+        split_tube_holder_block();
+        translate([-500, $part == "front_half" ? 0 : -1000, -500])
+            cube([1000, 1000, 1000]);
+    }

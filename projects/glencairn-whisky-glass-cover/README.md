@@ -6,8 +6,12 @@ Soft, flexible TPU covers shaped specifically to fit Glencairn-style whisky glas
 
 - [Standard cover](whisky-glass-cover/)
 
-	![Glencairn whisky glass cover](whisky-glass-cover/screenshots/whisky-glass-cover.png)
+<!-- screenshots:start whisky-glass-cover -->
+![All parts](whisky-glass-cover/screenshots/layout.png)
+<!-- screenshots:end whisky-glass-cover -->
 - [Cover with Maker's Mark logo](whisky-glass-cover-mm/)
 
-	![Glencairn whisky glass cover with Maker's Mark logo](whisky-glass-cover-mm/screenshots/whisky-glass-cover-mm.png)
+<!-- screenshots:start whisky-glass-cover-mm -->
+![All parts](whisky-glass-cover-mm/screenshots/layout.png)
+<!-- screenshots:end whisky-glass-cover-mm -->
 
