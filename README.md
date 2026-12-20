@@ -15,23 +15,18 @@ This repository contains miscellaneous OpenSCAD projects of mine that do not hav
 <!-- screenshots:start projects/12V-ceiling-fan-blade -->
 ![All parts](projects/12V-ceiling-fan-blade/screenshots/layout.png)
 <!-- screenshots:end projects/12V-ceiling-fan-blade -->
-- [Bolt Handle](projects/bolt-handle/)
 
+- [Bolt Handle](projects/bolt-handle/)
 <!-- screenshots:start projects/bolt-handle -->
 ![All parts](projects/bolt-handle/screenshots/layout.png)
 <!-- screenshots:end projects/bolt-handle -->
-- [Bolt Handle Dexterity Trainer](projects/bolt-handle-dexterity-trainer/)
 
+- [Bolt Handle Dexterity Trainer](projects/bolt-handle-dexterity-trainer/)
 <!-- screenshots:start projects/bolt-handle-dexterity-trainer -->
 ![All parts](projects/bolt-handle-dexterity-trainer/screenshots/layout2.png)
 <!-- screenshots:end projects/bolt-handle-dexterity-trainer -->
-- [Drumsticks Holder](projects/drumsticks-holder/)
 
-<!-- screenshots:start projects/drumsticks-holder -->
-![All parts](projects/drumsticks-holder/screenshots/layout.png)
-<!-- screenshots:end projects/drumsticks-holder -->
 - [Fan Can Holder](projects/fan-can-holder/)
-
 <!-- screenshots:start projects/fan-can-holder -->
 ![All parts](projects/fan-can-holder/screenshots/layout.png)
 <!-- screenshots:end projects/fan-can-holder -->
@@ -44,14 +39,6 @@ This repository contains miscellaneous OpenSCAD projects of mine that do not hav
 ![All parts](projects/glencairn-whisky-glass-cover/whisky-glass-cover-mm/screenshots/layout.png)
 <!-- screenshots:end projects/glencairn-whisky-glass-cover/whisky-glass-cover-mm -->
 
-- [SVG Magnets](projects/svg-magnets/)
-<!-- screenshots:start projects/svg-magnets/starbucks/starbucks-workers-united-siren -->
-![All parts](projects/svg-magnets/starbucks/starbucks-workers-united-siren/screenshots/layout.png)
-<!-- screenshots:end projects/svg-magnets/starbucks/starbucks-workers-united-siren -->
-<!-- screenshots:start projects/svg-magnets/starbucks/starbucks-workers-united-skeleton -->
-![All parts](projects/svg-magnets/starbucks/starbucks-workers-united-skeleton/screenshots/layout.png)
-<!-- screenshots:end projects/svg-magnets/starbucks/starbucks-workers-united-skeleton -->
-
 - [PCM2704 Mounts](projects/PCM2704/)  
 <!-- screenshots:start projects/PCM2704 -->
 ![All parts](projects/PCM2704/screenshots/layout.png)
@@ -60,22 +47,35 @@ This repository contains miscellaneous OpenSCAD projects of mine that do not hav
 - [Phono Preamp Holder](projects/phono-preamp-holder/)
 <!-- screenshots:start projects/phono-preamp-holder -->
 ![All parts](projects/phono-preamp-holder/screenshots/layout.png)
-
 <!-- screenshots:end projects/phono-preamp-holder -->
+
 - [Right-Hand-Drive Conversion Pulley Spacer](projects/right-hand-drive-conversion-pulley-spacer/)
 <!-- screenshots:start projects/right-hand-drive-conversion-pulley-spacer -->
 ![All parts](projects/right-hand-drive-conversion-pulley-spacer/screenshots/layout.png)
 <!-- screenshots:end projects/right-hand-drive-conversion-pulley-spacer -->
 
-- [Shaft Cutting Jig](projects/shaft-cutting-jig/)
-<!-- screenshots:start projects/shaft-cutting-jig -->
-![All parts](projects/shaft-cutting-jig/screenshots/layout.png)
-<!-- screenshots:end projects/shaft-cutting-jig -->
-
 - [Tippmann A5 Flashlight Barrel Mount](projects/tippmann-a5-flashlight-barrel-mount/)  
 <!-- screenshots:start projects/tippmann-a5-flashlight-barrel-mount -->
 ![All parts](projects/tippmann-a5-flashlight-barrel-mount/screenshots/layout2.png)
 <!-- screenshots:end projects/tippmann-a5-flashlight-barrel-mount -->
+
+- [SVG Magnets](projects/svg-magnets/)
+<!-- screenshots:start projects/svg-magnets/starbucks/starbucks-workers-united-siren -->
+![All parts](projects/svg-magnets/starbucks/starbucks-workers-united-siren/screenshots/layout.png)
+<!-- screenshots:end projects/svg-magnets/starbucks/starbucks-workers-united-siren -->
+<!-- screenshots:start projects/svg-magnets/starbucks/starbucks-workers-united-skeleton -->
+![All parts](projects/svg-magnets/starbucks/starbucks-workers-united-skeleton/screenshots/layout.png)
+<!-- screenshots:end projects/svg-magnets/starbucks/starbucks-workers-united-skeleton -->
+
+- [Drumsticks Holder](projects/drumsticks-holder/)
+<!-- screenshots:start projects/drumsticks-holder -->
+![All parts](projects/drumsticks-holder/screenshots/layout.png)
+<!-- screenshots:end projects/drumsticks-holder -->
+
+- [Shaft Cutting Jig](projects/shaft-cutting-jig/)
+<!-- screenshots:start projects/shaft-cutting-jig -->
+![All parts](projects/shaft-cutting-jig/screenshots/layout.png)
+<!-- screenshots:end projects/shaft-cutting-jig -->
 
 - [Guitar Stand Protective Cover](projects/guitar-stand-protective-cover/)
 <!-- screenshots:start projects/guitar-stand-protective-cover -->
