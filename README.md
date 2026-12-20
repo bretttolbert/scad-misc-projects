@@ -39,6 +39,11 @@ This repository contains miscellaneous OpenSCAD projects of mine that do not hav
 ![All parts](projects/glencairn-whisky-glass-cover/whisky-glass-cover-mm/screenshots/layout.png)
 <!-- screenshots:end projects/glencairn-whisky-glass-cover/whisky-glass-cover-mm -->
 
+- [Milk Crate Placard](projects/milk-crate-placard/)
+<!-- screenshots:start projects/milk-crate-placard -->
+![All parts](projects/milk-crate-placard/screenshots/layout.png)
+<!-- screenshots:end projects/milk-crate-placard -->
+
 - [PCM2704 Mounts](projects/PCM2704/)  
 <!-- screenshots:start projects/PCM2704 -->
 ![All parts](projects/PCM2704/screenshots/layout.png)
@@ -92,7 +97,7 @@ This repository contains miscellaneous OpenSCAD projects of mine that do not hav
 
 ## Development
 
-OpenSCAD is required; the fan/can holder also requires [BOSL2](https://github.com/BelfrySCAD/BOSL2) in the OpenSCAD library path.
+OpenSCAD is required; the fan/can holder and milk crate placard also require [BOSL2](https://github.com/BelfrySCAD/BOSL2) in the OpenSCAD library path.
 
 Run `make` (or `make -j4`) at the repository root to export every part of every leaf project to that project's `out/` directory. Nested cover and SVG-magnet projects are discovered recursively. Run `make projects/bolt-handle` to build one project, or `make -C projects/bolt-handle out/handle_inner.stl` to build one part. `make clean` removes generated `out/` directories.
 
