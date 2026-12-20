@@ -21,6 +21,12 @@ module render_part(selected_part) {
 
 include <../../../../dev/scad/render.scad>
 
-if (action == "render" && len(parts) > 1)
-    %translate([3 * part_spacing, 2 * part_spacing, 0])
-        let($part = "bolt_reference") model();
+module render_layout() {
+    if (parts == PARTS)
+        let($part = undef) model();
+    else {
+        render_grid();
+        %translate([3 * part_spacing, 2 * part_spacing, 0])
+            let($part = "bolt_reference") model();
+    }
+}

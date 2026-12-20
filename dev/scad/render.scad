@@ -1,5 +1,15 @@
 function contains(values, value) = len([for (item = values) if (item == value) item]) > 0;
 
+module render_grid() {
+    for (part_index = [0 : len(parts) - 1])
+        translate([(part_index % 4) * part_spacing, floor(part_index / 4) * part_spacing, 0])
+            render_part(parts[part_index]);
+}
+
+module render_layout() {
+    render_grid();
+}
+
 assert(contains(ACTIONS, action), str("Unknown action: ", action));
 assert(is_list(echovars), "echovars must be a list.");
 assert(is_list(parts) && len(parts) > 0, "parts must be a non-empty list.");
@@ -21,7 +31,5 @@ if (action == "echovars") {
     render_part(parts[0]);
 } else {
     assert(layout == "" || contains(LAYOUTS, layout), str("Unknown layout: ", layout));
-    for (part_index = [0 : len(parts) - 1])
-        translate([(part_index % 4) * part_spacing, floor(part_index / 4) * part_spacing, 0])
-            render_part(parts[part_index]);
+    render_layout();
 }
