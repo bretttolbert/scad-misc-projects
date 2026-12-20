@@ -21,7 +21,7 @@ I've successfully printed v1.4 in both TPU and PLA. Both prints turned out prett
 # Layout
 
 <!-- screenshots:start -->
-![All parts](screenshots/layout.png)
+![All parts](screenshots/layout2.png)
 <!-- screenshots:end -->
 
 # Parts

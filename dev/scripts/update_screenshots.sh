@@ -108,7 +108,7 @@ update_readme() {
     fi
     local start_marker="<!-- screenshots:start$suffix -->"
     local end_marker="<!-- screenshots:end$suffix -->"
-    gallery="$start_marker"$'\n'"![All parts]($image_dir/layout.png)"$'\n'"$end_marker"
+    gallery="$start_marker"$'\n'"![All parts]($image_dir/$layout_image)"$'\n'"$end_marker"
     temporary_readme="$(mktemp "$readme_dir/.readme.XXXXXX")"
     awk -v gallery="$gallery" -v start_marker="$start_marker" -v end_marker="$end_marker" \
         -v update_parts="$update_parts" -v part_names="$*" -v image_dir="$image_dir" '
@@ -153,6 +153,7 @@ update_project() (
         exit 1
     fi
     source "$config_file"
+    layout_image="${layout_image:-layout.png}"
     read -r -a parts <<< "${project_parts[$project]}"
     output_dir="${output_override:-$project/screenshots}"
     mkdir -p "$output_dir"
@@ -161,7 +162,7 @@ update_project() (
         selection="$(printf '"%s",' "${parts[@]}")"
         layout_mode=render
         if ((${#parts[@]} > 1)) && [[ "${layout_render:-false}" != true ]]; then layout_mode=preview; fi
-        render_image "$output_dir/layout.png" "${part_layout:-}" "$selection" "$layout_mode"
+        render_image "$output_dir/$layout_image" "${part_layout:-}" "$selection" "$layout_mode"
     fi
     for part in "${parts[@]}"; do
         if (($#)); then

@@ -4,6 +4,13 @@ This repository contains miscellaneous OpenSCAD projects of mine that do not hav
 
 ## Projects
 
+### Original projects with their own external repositories
+
+- [scad-phone-holder-magnet](https://github.com/bretttolbert/scad-phone-holder-magnet)  
+  ![Phone holder magnet](screenshots/scad-phone-holder-magnet.png)
+
+### Original projects in this repository
+
 - [12V Ceiling Fan Blade](projects/12V-ceiling-fan-blade/)  
 <!-- screenshots:start projects/12V-ceiling-fan-blade -->
 ![All parts](projects/12V-ceiling-fan-blade/screenshots/layout.png)
@@ -28,11 +35,7 @@ This repository contains miscellaneous OpenSCAD projects of mine that do not hav
 <!-- screenshots:start projects/fan-can-holder -->
 ![All parts](projects/fan-can-holder/screenshots/layout.png)
 <!-- screenshots:end projects/fan-can-holder -->
-- [Folding Knife Frame Lock (Modified)](projects/folding-knife-frame-lock-mod/)
 
-<!-- screenshots:start projects/folding-knife-frame-lock-mod -->
-![All parts](projects/folding-knife-frame-lock-mod/screenshots/layout.png)
-<!-- screenshots:end projects/folding-knife-frame-lock-mod -->
 - [Glencairn Whisky Glass Covers](projects/glencairn-whisky-glass-cover/)
 <!-- screenshots:start projects/glencairn-whisky-glass-cover/whisky-glass-cover -->
 ![All parts](projects/glencairn-whisky-glass-cover/whisky-glass-cover/screenshots/layout.png)
@@ -40,11 +43,7 @@ This repository contains miscellaneous OpenSCAD projects of mine that do not hav
 <!-- screenshots:start projects/glencairn-whisky-glass-cover/whisky-glass-cover-mm -->
 ![All parts](projects/glencairn-whisky-glass-cover/whisky-glass-cover-mm/screenshots/layout.png)
 <!-- screenshots:end projects/glencairn-whisky-glass-cover/whisky-glass-cover-mm -->
-- [Guitar Stand Protective Cover](projects/guitar-stand-protective-cover/)
 
-<!-- screenshots:start projects/guitar-stand-protective-cover -->
-![All parts](projects/guitar-stand-protective-cover/screenshots/layout.png)
-<!-- screenshots:end projects/guitar-stand-protective-cover -->
 - [SVG Magnets](projects/svg-magnets/)
 <!-- screenshots:start projects/svg-magnets/starbucks/starbucks-workers-united-siren -->
 ![All parts](projects/svg-magnets/starbucks/starbucks-workers-united-siren/screenshots/layout.png)
@@ -52,34 +51,44 @@ This repository contains miscellaneous OpenSCAD projects of mine that do not hav
 <!-- screenshots:start projects/svg-magnets/starbucks/starbucks-workers-united-skeleton -->
 ![All parts](projects/svg-magnets/starbucks/starbucks-workers-united-skeleton/screenshots/layout.png)
 <!-- screenshots:end projects/svg-magnets/starbucks/starbucks-workers-united-skeleton -->
+
 - [PCM2704 Mounts](projects/PCM2704/)  
 <!-- screenshots:start projects/PCM2704 -->
 ![All parts](projects/PCM2704/screenshots/layout.png)
 <!-- screenshots:end projects/PCM2704 -->
-- [Phono Preamp Holder](projects/phono-preamp-holder/)
 
+- [Phono Preamp Holder](projects/phono-preamp-holder/)
 <!-- screenshots:start projects/phono-preamp-holder -->
 ![All parts](projects/phono-preamp-holder/screenshots/layout.png)
+
 <!-- screenshots:end projects/phono-preamp-holder -->
 - [Right-Hand-Drive Conversion Pulley Spacer](projects/right-hand-drive-conversion-pulley-spacer/)
-
 <!-- screenshots:start projects/right-hand-drive-conversion-pulley-spacer -->
 ![All parts](projects/right-hand-drive-conversion-pulley-spacer/screenshots/layout.png)
 <!-- screenshots:end projects/right-hand-drive-conversion-pulley-spacer -->
-- [Shaft Cutting Jig](projects/shaft-cutting-jig/)
 
+- [Shaft Cutting Jig](projects/shaft-cutting-jig/)
 <!-- screenshots:start projects/shaft-cutting-jig -->
 ![All parts](projects/shaft-cutting-jig/screenshots/layout.png)
 <!-- screenshots:end projects/shaft-cutting-jig -->
+
 - [Tippmann A5 Flashlight Barrel Mount](projects/tippmann-a5-flashlight-barrel-mount/)  
 <!-- screenshots:start projects/tippmann-a5-flashlight-barrel-mount -->
-![All parts](projects/tippmann-a5-flashlight-barrel-mount/screenshots/layout.png)
+![All parts](projects/tippmann-a5-flashlight-barrel-mount/screenshots/layout2.png)
 <!-- screenshots:end projects/tippmann-a5-flashlight-barrel-mount -->
 
-## Projects with their own repositories
+- [Guitar Stand Protective Cover](projects/guitar-stand-protective-cover/)
+<!-- screenshots:start projects/guitar-stand-protective-cover -->
+![All parts](projects/guitar-stand-protective-cover/screenshots/layout.png)
+<!-- screenshots:end projects/guitar-stand-protective-cover -->
 
-- [scad-phone-holder-magnet](https://github.com/bretttolbert/scad-phone-holder-magnet)  
-  ![Phone holder magnet](screenshots/scad-phone-holder-magnet.png)
+### Non-original projects (mods)
+
+- [Folding Knife Frame Lock (Modified)](projects/folding-knife-frame-lock-mod/)
+<!-- screenshots:start projects/folding-knife-frame-lock-mod -->
+![All parts](projects/folding-knife-frame-lock-mod/screenshots/layout.png)
+<!-- screenshots:end projects/folding-knife-frame-lock-mod -->
+
 
 ## Development
 
@@ -101,7 +110,7 @@ The `echovars` action also accepts `action`, `layout`, `parts`, and `echovars`.
 
 ### Screenshots
 
-Run `make screenshots` to update all projects, or `make -C projects/bolt-handle screenshots` for one. A full run renders all defined parts in the default layout to `screenshots/layout.png`, then each part to `screenshots/<part>.png`. Leaf READMEs show the layout and every part; ancestor READMEs show only each project's layout.
+Run `make screenshots` to update all projects, or `make -C projects/bolt-handle screenshots` for one. A full run renders all defined parts in the default layout to `screenshots/layout.png` (or the `layout_image` filename in the project's `screenshots.conf`), then each part to `screenshots/<part>.png`. Leaf READMEs show the layout and every part; ancestor READMEs show only each project's layout.
 
 The [screenshot script](dev/scripts/update_screenshots.sh) accepts `-p DIR` to select a leaf project, `-w NUM` and `-H NUM` for image dimensions, and `-c FILE` or `-o DIR` overrides when `-p` is provided. Pass part names to update only matching previews without changing README galleries:
 
