@@ -11,7 +11,7 @@ This repository contains miscellaneous OpenSCAD projects of mine that do not hav
 - [Bolt Handle](projects/bolt-handle/)
 
 <!-- screenshots:start projects/bolt-handle -->
-![All parts](projects/bolt-handle/screenshots/layout.png)
+![All parts](projects/bolt-handle/screenshots/layout.png?v=2)
 <!-- screenshots:end projects/bolt-handle -->
 - [Bolt Handle Dexterity Trainer](projects/bolt-handle-dexterity-trainer/)
 
