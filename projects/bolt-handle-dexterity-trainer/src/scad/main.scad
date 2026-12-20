@@ -20,3 +20,7 @@ module render_part(selected_part) {
 }
 
 include <../../../../dev/scad/render.scad>
+
+if (action == "render" && len(parts) > 1)
+    %translate([3 * part_spacing, 2 * part_spacing, 0])
+        let($part = "bolt_reference") model();

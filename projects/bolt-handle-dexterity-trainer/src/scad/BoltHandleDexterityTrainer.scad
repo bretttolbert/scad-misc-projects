@@ -12,7 +12,7 @@ bolt_head_clearance = 0.4;
 inner_width = 22;
 
 /* [Handle] */
-view = is_undef($part) ? "layout" : $part == "handle_inner" || $part == "handle_outer" ? $part : "nut"; // [layout, handle_inner, handle_outer, nut, assembled, section, bolt_reference]
+view = is_undef($part) ? "layout" : $part == "handle_inner" || $part == "handle_outer" || $part == "bolt_reference" ? $part : "nut"; // [layout, handle_inner, handle_outer, nut, assembled, section, bolt_reference]
 screw_count = 2; // [2:1:4]
 sliding_clearance = 0.3;
 
