@@ -11,12 +11,12 @@ This repository contains miscellaneous OpenSCAD projects of mine that do not hav
 - [Bolt Handle](projects/bolt-handle/)
 
 <!-- screenshots:start projects/bolt-handle -->
-![All parts](projects/bolt-handle/screenshots/layout.png?v=2)
+![All parts](projects/bolt-handle/screenshots/layout.png)
 <!-- screenshots:end projects/bolt-handle -->
 - [Bolt Handle Dexterity Trainer](projects/bolt-handle-dexterity-trainer/)
 
 <!-- screenshots:start projects/bolt-handle-dexterity-trainer -->
-![All parts](projects/bolt-handle-dexterity-trainer/screenshots/layout.png?v=2)
+![All parts](projects/bolt-handle-dexterity-trainer/screenshots/layout2.png)
 <!-- screenshots:end projects/bolt-handle-dexterity-trainer -->
 - [Drumsticks Holder](projects/drumsticks-holder/)
 

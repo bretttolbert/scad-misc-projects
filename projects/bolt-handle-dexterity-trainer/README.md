@@ -23,7 +23,7 @@ Open `src/scad/BoltHandleDexterityTrainer.scad` to adjust the trainer sizes, spa
 # Layout
 
 <!-- screenshots:start -->
-![All parts](screenshots/layout.png?v=2)
+![All parts](screenshots/layout2.png)
 <!-- screenshots:end -->
 
 # Parts
